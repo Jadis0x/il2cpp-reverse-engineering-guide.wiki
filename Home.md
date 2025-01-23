@@ -1,0 +1,1 @@
+Il2cppInspector: C++ Scaffold Guide
